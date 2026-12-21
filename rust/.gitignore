@@ -1,0 +1,11 @@
+/target/
+/agent-mascot
+/.smoke/
+/.local/
+/legacy-csharp/
+/CodexMascot-*-Windows-x64/
+/test/
+*.tar.gz
+
+/Agent-Mascot-Windows-x64/
+*.zip

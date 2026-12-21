@@ -2,6 +2,8 @@
 
 Codex와 Claude Code의 로컬 기록, Gemini CLI·Qwen Code·Copilot CLI·OpenCode·Cursor·Antigravity·Kimi Code·Windsurf/Devin Desktop·Kiro CLI V3·Amp의 Hook/플러그인 이벤트를 읽어 작업 상태를 알려주는 Windows 10/11 x64 트레이 앱입니다. 작업을 끝내면 캐릭터가 팝업과 소리로 알려줍니다.
 
+> [Rust · Qt 버전 (Linux 및 Windows x64)](rust/README.md)도 사용할 수 있습니다. Rust 버전은 Codex와 Claude Code를 지원합니다.
+
 ![메인 창](docs/images/main-window.png)
 
 ## 캐릭터가 알려주는 상태
