@@ -2,7 +2,7 @@
 
 ## Windows x64
 
-[Windows 포터블 ZIP](https://github.com/StaRadian/codex-mascot/releases/download/v0.2.5-rust.1/agent-mascot-windows-x86_64.zip)을 모두 풀고 `AgentMascot.exe`를 실행하세요. [Windows 빌드 및 실행 방법](windows/README.md)
+[Windows 포터블 ZIP](https://github.com/StaRadian/agent-mascot/releases/download/v0.2.5-rust.1/agent-mascot-windows-x86_64.zip)을 모두 풀고 `AgentMascot.exe`를 실행하세요. [Windows 빌드 및 실행 방법](windows/README.md)
 
 ![Windows 메인 창](docs/windows-dashboard.png)
 
