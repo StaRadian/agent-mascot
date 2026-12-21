@@ -7,8 +7,8 @@
   바탕화면의 마스코트가 표정과 소리로 알려줍니다.
 </p>
 <p align="center">
-  <strong><a href="https://github.com/StaRadian/agent-mascot/releases/download/v0.2.5-rust.1/agent-mascot-windows-x86_64.zip">Windows x64 다운로드</a></strong>
-  · <a href="rust/README.md#환경과-빌드">Linux 빌드</a>
+  <strong><a href="https://github.com/StaRadian/agent-mascot/releases/download/v0.2.5-rust.1/AgentMascot-Setup.exe">Windows 설치</a></strong> · <strong><a href="https://github.com/StaRadian/agent-mascot/releases/download/v0.2.5-rust.1/agent-mascot-windows-x86_64.zip">Windows ZIP</a></strong>
+  · <strong><a href="https://github.com/StaRadian/agent-mascot/releases/download/v0.2.5-rust.1/agent-mascot-linux-x86_64.tar.gz">Linux x86-64</a></strong>
   · <a href="https://github.com/StaRadian/agent-mascot/releases/tag/v0.2.5-rust.1">릴리스 노트</a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## 시작하기
 
-1. **Windows**에서는 ZIP을 모두 풀고 `AgentMascot.exe`를 실행하세요. **Linux**에서는 [빌드 안내](rust/README.md#환경과-빌드)를 따라 실행하세요.
+1. **Windows**에서는 설치 파일을 실행하거나 ZIP을 모두 풀고 `AgentMascot.exe`를 실행하세요. **Linux**에서는 [필수 라이브러리](rust/README.md#환경과-빌드)를 확인하고 압축을 푼 폴더에서 `./agent-mascot`을 실행하세요.
 2. 마음에 드는 마스코트를 **선택됨** 영역에 끌어 놓으세요.
 3. **테스트**를 눌러 표정과 소리를 확인하고, 캐릭터를 원하는 위치로 옮기세요.
 
